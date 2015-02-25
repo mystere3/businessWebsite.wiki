@@ -1,0 +1,7 @@
+Welcome to the businessWebsite wiki!
+
+Wireframe designs for site: If you create a new wireframe, drop it here!
+
+https://wireframe.cc/gqJpuk - Homepage
+
+
